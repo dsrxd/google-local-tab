@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Local Tab for Google Search",
   "description": "Open a local new tab with Google Search, AI Mode, recent searches and shortcuts. Customize live suggestions and history in settings.",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "chrome_url_overrides": {
     "newtab": "index.html"
   },

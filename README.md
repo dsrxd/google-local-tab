@@ -4,7 +4,7 @@
 
 **A fast new tab for Microsoft Edge. Search Google or ask AI Mode without waiting for a homepage to load.**
 
-![Edge](https://img.shields.io/badge/Microsoft_Edge-Manifest_V3-087c88?style=flat-square) ![Version](https://img.shields.io/badge/version-2.0.0-2369ea?style=flat-square) ![Interface](https://img.shields.io/badge/interface-Russian-475569?style=flat-square)
+![Edge](https://img.shields.io/badge/Microsoft_Edge-Manifest_V3-087c88?style=flat-square) ![Version](https://img.shields.io/badge/version-2.0.1-2369ea?style=flat-square) ![Interface](https://img.shields.io/badge/interface-Russian-475569?style=flat-square)
 
 [**Download ZIP**](https://github.com/dsrxd/google-local-tab/archive/refs/heads/main.zip) · [Install in Edge](#install-in-edge) · [Privacy](PRIVACY.md)
 
@@ -12,7 +12,9 @@
 
 ## From Ctrl+T to a question
 
-Press **Ctrl+T** and click the search field. Type a query and press **Enter** for Google Search, or select **Режим ИИ** to keep your draft and ask Google AI Mode. Use **Shift+Enter** for another line and **Esc** to leave AI Mode.
+Press **Ctrl+T** and click the search field. Type a query and press **Enter** for Google Search, or select **Режим ИИ** to send your question directly to Google AI Mode without pressing Enter. The button glows in Google colors on hover or keyboard focus and respects reduced motion preferences.
+
+Select AI Mode with an empty field to compose a question and see recent AI searches if history is enabled. Use **Shift+Enter** for another line and **Esc** to leave AI Mode.
 
 | Feature | How it works |
 | --- | --- |

@@ -181,7 +181,15 @@ q.onclick=openBox;
 q.oninput=e=>{if(!e.isComposing)update();};
 q.oncompositionend=update;
 box.onsubmit=e=>{e.preventDefault();visit(q.value);};
-$('mode').onclick=()=>setMode(true);
+$('mode').onclick=()=>{
+  const text=q.value.trim();
+  if(text && rows[cursor]?.type!=='site'){
+    visit(text,true);
+    return;
+  }
+  q.value='';
+  setMode(true);
+};
 $('exit').onclick=()=>setMode(false);
 q.onkeydown=e=>{
   if(e.isComposing)return;
