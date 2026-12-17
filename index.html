@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Новая вкладка</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="logic.js" defer></script>
+  <script src="tab.js" defer></script>
+</head>
+<body>
+<svg width="0" height="0" class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <symbol id="app-myaccount" viewBox="0 0 32 32"><circle cx="16" cy="16" r="15" fill="#d2e3fc"/><circle cx="16" cy="12" r="6" fill="#4285f4"/><path d="M5 26a12 12 0 0 1 22 0 15 15 0 0 1-22 0" fill="#1967d2"/></symbol>
+    <symbol id="app-www" viewBox="0 0 32 32"><path fill="#4285f4" d="M30 13H16v6h8c-.5 2-1.6 3.4-3 4.3l5 4C29.7 24 31 19 30 13Z"/><path fill="#34a853" d="M26 27.3 21 23.3A9 9 0 0 1 7.6 19L2.4 23A15 15 0 0 0 26 27.3Z"/><path fill="#fbbc04" d="M7.6 19a9 9 0 0 1 0-6L2.4 9a15 15 0 0 0 0 14Z"/><path fill="#ea4335" d="M7.6 13a9 9 0 0 1 14.3-3.7l4.4-4.4A15.1 15.1 0 0 0 2.4 9Z"/></symbol>
+    <symbol id="app-maps" viewBox="0 0 32 32"><path fill="#34a853" d="M16 31C14 26 5 19 5 12a11 11 0 1 1 22 0c0 7-9 14-11 19"/><path fill="#4285f4" d="M5 12a11 11 0 0 1 4-8l7 8-8 8q-3-4-3-8"/><path fill="#ea4335" d="M8 4.4A11 11 0 0 1 22 3l-6 9Z"/><path fill="#fbbc04" d="M6.5 17 20 1.8q3.5 1 5 4L10 22Z"/><circle fill="#fff" cx="16" cy="12" r="4.3"/></symbol>
+    <symbol id="app-youtube" viewBox="0 0 32 32"><rect x="1" y="5.5" width="30" height="21" rx="6" fill="#ff0033"/><path d="m13 11 9 5-9 5Z" fill="#fff"/></symbol>
+    <symbol id="app-mail" viewBox="0 0 32 32"><path fill="#4285f4" d="M1 9h6v19H3q-2 0-2-2Z"/><path fill="#34a853" d="M31 9h-6v19h4q2 0 2-2Z"/><path fill="#ea4335" d="m7 6 9 7 9-7v8l-9 7-9-7Z"/><path fill="#c5221f" d="M1 9V7a3 3 0 0 1 5-2l1 1v8Z"/><path fill="#fbbc04" d="M31 9V7a3 3 0 0 0-5-2l-1 1v8Z"/></symbol>
+    <symbol id="app-drive" viewBox="0 0 32 32"><path fill="#34a853" d="M1 21 11 3h10L6 29Z"/><path fill="#fbbc04" d="M11 3h10l10 18-5 8Z"/><path fill="#4285f4" d="M1 21h30l-5 8H6Z"/><path fill="#0066da" d="M1 21h9.5L6 29Z"/><path fill="#ea4335" d="M21.5 21H31l-5 8Z"/><path fill="#188038" d="M11 3h10l-5 9Z"/></symbol>
+    <symbol id="app-calendar" viewBox="0 0 32 32"><rect x="2" y="2" width="28" height="28" rx="4" fill="#4285f4"/><path fill="#fff" d="M8 8h16v16H8Z"/><path fill="#34a853" d="M8 24h16v6H8Z"/><path fill="#fbbc04" d="M24 8h6v16h-6Z"/><path fill="#ea4335" d="M24 24h6l-6 6Z"/><path stroke="#1a73e8" fill="none" stroke-width="1.6" d="M10.5 13q1-2.5 3.4-1.5c2.4 1 1.2 4.3-1.6 4.2 4.7 0 3.5 7-1.7 4M17 13l3-2v10"/></symbol>
+    <symbol id="app-translate" viewBox="0 0 32 32"><rect x="9" y="6" width="22" height="24" rx="3" fill="#e1e5eb"/><path fill="#4285f4" d="M1 5q0-3 3-3h12l7 24H4q-3 0-3-3Z"/><path d="M14 11a5 5 0 1 0 1.2 4H11" stroke="white" fill="none" stroke-width="2.3"/><path d="M20 13h9m-5-3v3m2 0q0 5-5 8m.5-6 7 6" stroke="#5f6368" stroke-width="1.5" fill="none"/></symbol>
+    <symbol id="app-photos" viewBox="0 0 32 32"><path d="M16 16H1a7.5 7.5 0 0 1 15 0" fill="#fbbc04"/><path d="M16 16V1a7.5 7.5 0 0 1 0 15" fill="#ea4335"/><path d="M16 16h15a7.5 7.5 0 0 1-15 0" fill="#4285f4"/><path d="M16 16v15a7.5 7.5 0 0 1 0-15" fill="#34a853"/></symbol>
+    <symbol id="app-docs" viewBox="0 0 32 32"><path fill="#4285f4" d="M5 3q0-2 2-2h12l8 8v20q0 2-2 2H7q-2 0-2-2Z"/><path fill="#aecbfa" d="M19 1v8h8Z"/><path stroke="#fff" stroke-width="2" d="M10 15h12m-12 4h12m-12 4h8"/></symbol>
+    <symbol id="app-sheets" viewBox="0 0 32 32"><path fill="#0f9d58" d="M5 3q0-2 2-2h12l8 8v20q0 2-2 2H7q-2 0-2-2Z"/><path fill="#87ceac" d="M19 1v8h8Z"/><path stroke="white" fill="none" stroke-width="1.7" d="M9.5 13h13v11h-13Zm0 4h13m-13 3.4h13M16 13v11"/></symbol>
+    <linearGradient id="gem" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f46466"/><stop offset=".48" stop-color="#906ee7"/><stop offset=".75" stop-color="#4285f4"/><stop offset="1" stop-color="#34a853"/></linearGradient>
+    <symbol id="app-gemini" viewBox="0 0 32 32"><path fill="url(#gem)" d="M16 0q2 14 16 16-14 2-16 16Q14 18 0 16 14 14 16 0"/></symbol>
+    <g id="plus"><path d="M12 5v14M5 12h14" stroke-width="2.25"/></g>
+    <g id="cross"><path d="M6 6l12 12M6 18 18 6"/></g>
+    <g id="micIcon"><rect x="9" y="2" width="6" height="12" rx="3" fill="currentColor" stroke="none"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 18v4"/></g>
+    <g id="lensIcon"><path d="M3.5 10V8a3 3 0 0 1 3-3H9l1-2h4l1 2h2.5a3 3 0 0 1 3 3v2M3.5 15v2a3 3 0 0 0 3 3H10"/><g fill="currentColor" stroke="none"><circle cx="12" cy="12" r="3.6"/><circle cx="18.8" cy="18.3" r="2.4"/></g></g>
+    <g id="aiIcon"><path d="M10 4a6.4 6.4 0 1 0 4.5 10.8M12 12l9 9"/><path d="M18 1.3c.8 3.6 1.6 4.6 5.2 5.4-3.6.9-4.4 1.7-5.2 5.3-.9-3.6-1.7-4.4-5.3-5.3C16.3 5.9 17.1 4.9 18 1.3Z" fill="currentColor" stroke="none"/></g>
+    <g id="pencil" fill="currentColor" stroke="none"><path d="M3 17.2V21h3.8L18 9.8 14.2 6 3 17.2Zm17.7-10.1a1 1 0 0 0 0-1.4l-2.4-2.4a1 1 0 0 0-1.4 0L15 5.2 18.8 9Z"/></g>
+    <g id="clock"><path d="M3.5 10a8.6 8.6 0 1 1 .6 5.3M3 5.7V10h4.2M12 7.6V12l3.2 2.2"/></g>
+    <g id="mag"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></g>
+    <g id="up"><path d="M12 20V4m-7 7 7-7 7 7"/></g>
+    <g id="more" stroke="none" fill="currentColor"><circle cx="12" cy="5" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="12" cy="19" r="1.8"/></g>
+    <g id="file"><path d="M5 3h9l5 5v13H5ZM14 3v6h5M9 13h6m-6 4h5"/></g>
+    <g id="pic"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="9" r="1.5"/><path d="m4 18 5-5 3 3 4-5 5 6"/></g>
+    <g id="hAI"><path d="M3 6h17M3 11h12M3 16h6"/><path fill="currentColor" stroke="none" d="M18 12q.8 4 5 5-4 1-5 5-1-4-5-5 4-1 5-5Z"/></g>
+  </defs>
+</svg>
+<header>
+  <a href="https://mail.google.com/mail/">Почта</a>
+  <a href="https://www.google.com/imghp?hl=ru">Картинки</a>
+  <button class="round" id="grid" title="Приложения Google" aria-label="Приложения Google" popovertarget="apps"><i></i></button>
+</header>
+<nav id="apps" popover aria-label="Приложения Google"></nav>
+<main>
+  <div id="brand"><img src="logo.svg" width="270" height="82" alt="Local Tab"></div>
+  <div class="holder">
+    <form id="box" action="https://www.google.com/search" method="get" autocomplete="off" role="search">
+      <div id="bar">
+        <button type="button" class="round" id="add" title="Добавить изображение или файл" aria-label="Добавить изображение или файл" popovertarget="attach"><svg viewBox="0 0 24 24"><use href="#plus"/></svg></button>
+        <textarea rows="1" id="q" name="q" role="combobox" aria-controls="list" aria-expanded="false" aria-autocomplete="list" aria-label="Google" placeholder="Google" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="4000"></textarea>
+        <button class="round" id="mic" type="button" title="Голосовой поиск" aria-label="Голосовой поиск"><svg viewBox="0 0 24 24"><use href="#micIcon"/></svg></button>
+        <button class="round" id="lens" type="button" title="Поиск по картинке" aria-label="Поиск по картинке"><svg viewBox="0 0 24 24"><use href="#lensIcon"/></svg></button>
+        <button id="mode" type="button" title="Используйте режим ИИ для Google Поиска"><svg viewBox="0 0 24 24"><use href="#aiIcon"/></svg><span>Режим ИИ</span></button>
+        <button class="round" id="send" type="submit" title="Отправить" aria-label="Отправить" hidden><svg viewBox="0 0 24 24"><use href="#up"/></svg></button>
+        <button class="round" type="button" id="exit" title="Выйти из режима ИИ" aria-label="Выйти из режима ИИ" hidden><svg viewBox="0 0 24 24"><use href="#cross"/></svg></button>
+      </div>
+      <div role="listbox" aria-label="Подсказки" id="list" hidden></div>
+      <button type="button" id="aiHistory" hidden><svg viewBox="0 0 24 24"><use href="#hAI"/></svg>Посмотреть историю режима ИИ</button>
+    </form>
+  </div>
+  <div id="shortcuts" aria-label="Ярлыки"></div>
+</main>
+<nav id="attach" popover>
+  <a href="https://www.google.com/imghp?hl=ru" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24"><use href="#pic"/></svg>Добавить изображения в Google Картинках</a>
+  <a href="https://www.google.com/aimode?hl=ru" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24"><use href="#file"/></svg>Добавить файлы в режиме ИИ Google</a>
+</nav>
+<button id="custom" type="button" title="Настроить эту страницу"><svg viewBox="0 0 24 24"><use href="#pencil"/></svg><span>Настроить вкладку</span></button>
+<dialog id="settings">
+  <div class="title"><h2>Настроить новую вкладку</h2><button class="round" data-close aria-label="Закрыть"><svg viewBox="0 0 24 24"><use href="#cross"/></svg></button></div>
+  <section><h3>Оформление</h3><div id="themes">
+    <button data-theme="auto">Как в системе</button><button data-theme="light">Светлое</button><button data-theme="dark">Тёмное</button>
+  </div></section>
+  <section><h3>Ярлыки</h3>
+    <label><input type="radio" name="tiles" value="manual">Мои ярлыки</label>
+    <label><input type="radio" name="tiles" value="top">Часто посещаемые сайты</label>
+    <label><input type="radio" name="tiles" value="none">Скрыть ярлыки</label>
+    <button class="text" id="unhide">Вернуть скрытые сайты</button>
+  </section>
+  <section><h3>Поиск</h3>
+    <label><input id="recent" type="checkbox">Показывать запросы Google из журнала Edge</label>
+    <label><input id="remote" type="checkbox">Показывать подсказки Google при вводе</label>
+    <p>Для подсказок набираемый текст передаётся Google до отправки запроса. История Edge читается локально.</p>
+    <button class="text" id="restore">Вернуть скрытые запросы</button>
+  </section>
+  <div class="actions"><button class="primary" data-close>Готово</button></div>
+</dialog>
+<dialog id="edit">
+  <form id="editForm" autocomplete="off">
+    <h2 id="editTitle">Новый ярлык</h2>
+    <label>Название<input id="name" maxlength="80"></label>
+    <label>URL<input id="url" required maxlength="2048" placeholder="https://"></label>
+    <div class="actions"><button class="text" type="button" id="remove">Удалить</button><button data-close type="button">Отмена</button><button class="primary">Готово</button></div>
+  </form>
+</dialog>
+<dialog id="past">
+  <div class="title"><h2>История режима ИИ</h2><button class="round" data-close aria-label="Закрыть"><svg viewBox="0 0 24 24"><use href="#cross"/></svg></button></div>
+  <div id="previous"></div>
+  <a href="https://www.google.com/aimode?hl=ru">Открыть режим ИИ и историю в Google</a>
+</dialog>
+<dialog id="voice">
+  <div class="title"><h2>Голосовой поиск</h2><button class="round" data-close aria-label="Закрыть"><svg viewBox="0 0 24 24"><use href="#cross"/></svg></button></div>
+  <p id="voiceMsg" role="status"></p><a href="https://www.google.com/?hl=ru">Открыть Google для голосового поиска</a>
+</dialog>
+<div id="toast" role="status" hidden></div>
+</body></html>
